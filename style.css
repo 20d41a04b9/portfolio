@@ -1,0 +1,260 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: #eaeaea;
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: radial-gradient(circle at top, #111 0%, #000 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  color: #fff;
+}
+
+.profile-pic {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.profile-pic img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid beige;
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.4);
+  transition: transform 0.4s ease;
+}
+
+.profile-pic img:hover {
+  transform: scale(1.07);
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+h1 span {
+  color: cadetblue;
+}
+
+.role {
+  margin-top: 0.4rem;
+  font-size: 1.2rem;
+  color: #9ca3af;
+}
+
+.hero-buttons {
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary-btn {
+  background-color: cadetblue;
+  color: white;
+}
+
+.primary-btn:hover {
+  background-color: cadetblue;
+}
+
+.secondary-btn {
+  border: 2px solid cadetblue;
+  color: cadetblue;
+  margin-left: 10px;
+}
+
+.secondary-btn:hover {
+  background-color: cadetblue;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(20, 20, 20, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #eaeaea;
+  font-weight: 500;
+  position: relative;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: cadetblue;
+  transition: width 0.3s;
+}
+
+.navbar a:hover::after,
+.navbar a.active::after {
+  width: 100%;
+}
+
+/* Sections */
+section {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+h2 {
+  color: cadetblue;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: #cfcfcf;
+  line-height: 1.7;
+}
+
+/* Education & Experience */
+.edu-card, .exp-card {
+  background: #111;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem 0;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.15);
+}
+
+.edu-card h3, .exp-card h3 {
+  color: cadetblue;
+  margin-bottom: 0.5rem;
+}
+
+/* Skills Section */
+.glass-section {
+  background: rgba(25, 25, 25, 0.8);
+  border-radius: 16px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.4);
+  padding: 2rem;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.skill {
+  background: #1f2937;
+  padding: 0.8rem 1.3rem;
+  border-radius: 6px;
+  font-weight: 500;
+  color: cadetblue;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  background: cadetblue;
+  color: #fff;
+  transform: translateY(-4px);
+}
+
+/* Projects */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: #111;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.1);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(59, 130, 246, 0.25);
+}
+
+.project-card h3 {
+  color: cadetblue;
+}
+
+.tags span {
+  display: inline-block;
+  background: #1f2937;
+  color: cadetblue;
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin: 3px;
+  font-size: 0.8rem;
+}
+
+/* Quote Section */
+.quote-section {
+  background: linear-gradient(120deg, #1e3a8a, cadetblue);
+  color: white;
+  padding: 3rem 1rem;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+/* Contact */
+.contact-info a {
+  color: cadetblue;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid #1f2937;
+}
+
